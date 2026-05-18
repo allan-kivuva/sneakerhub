@@ -1,0 +1,18 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Nike Air Max",
+      "description": "Comfortable running sneaker",
+      "brand": "Nike",
+      "price": 120
+    },
+    {
+      "id": 2,
+      "name": "Adidas Ultraboost",
+      "description": "Stylish everyday sneaker",
+      "brand": "Adidas",
+      "price": 140
+    }
+  ]
+}
